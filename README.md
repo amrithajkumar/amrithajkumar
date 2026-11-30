@@ -8,8 +8,6 @@ src="https://raw.githubusercontent.com/amrithajkumar/amrithajkumar/main/assets/g
 width="100%"
 alt="Amritha's pixel-art coding universe"
 />
-
-<br/><br/>
 <div align="center">
 
 <!-- ANIMATED HEADER -->
