@@ -49,37 +49,51 @@ I'm a Computer Science undergraduate interested in building meaningful software,
 
 </div>
 
-## ✦ Featured Projects
 
-<!-- Replace repository URLs with the confirmed GitHub links -->
+## ✦ Featured Projects
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+### 🛰️ Sensor Fusion
+
+A technical project exploring multi-sensor fusion.
+
+**Status:** Active development
+
+[View Repository →](https://github.com/amrithajkumar/sensorfusion)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🛍️ Amra Vintage
 
-An e-commerce website exploring web development and online shopping experiences.
+An e-commerce web application for vintage collectibles.
 
-**Focus:** Web Development
+**Status:** Existing project
 
-</td>
-<td width="33%" valign="top">
-
-### ♻️ EcoSort
-
-A waste management application designed to encourage smarter waste segregation.
-
-**Focus:** Mobile Development
+[View Repository →](https://github.com/amrithajkumar/Amra-Vintage-E-Commerce-web-)
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 🤖 TalentDiscovery
+### 📅 Panic2plan
 
-An AI/ML project exploring talent discovery and opportunities for rural communities.
+A study planner designed to help organize academic tasks and productivity.
 
-**Focus:** AI & Machine Learning
+**Status:** In development
+
+[View Repository →](https://github.com/amrithajkumar/Panic2plan)
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Coming Soon
+
+More experiments, applications and ideas in progress.
 
 </td>
 </tr>
