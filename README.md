@@ -30,6 +30,15 @@ src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:101B35
 <img src="https://img.shields.io/badge/GitHub-Follow-242B45?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<br/><br/><br/>
+
+<!-- YOUR PIXEL ART GIF BELOW THE NAME -->
+<img
+src="https://raw.githubusercontent.com/amrithajkumar/amrithajkumar/main/assets/gitbanner.gif"
+width="100%"
+alt="Amritha's pixel-art coding universe"
+/>
+
 <br/><br/>
 
 <!-- VISITOR COUNTER: IMAGE ONLY, NO EXTERNAL LINK -->
