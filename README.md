@@ -85,6 +85,17 @@ src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:101B35
 
 ---
 
+<h2 align="center">🐍 The Contribution Trail</h2>
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/amrithajkumar/amrithajkumar/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="GitHub Contribution Snake Animation"
+  />
+</div>
+
+
 <!-- TECH STACK -->
 
 <h2 align="center">⚡ MY TECH UNIVERSE</h2>
