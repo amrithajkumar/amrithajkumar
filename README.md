@@ -213,33 +213,36 @@ A collaborative FinTech project exploring regulatory intelligence, AI-assisted a
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C8A75E" width="100%"/>
 
-<h2><code>📊 GitHub Statistics</code></h2>
+
+## <code>📊 GitHub Statistics</code>
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="50%" align="center">
 
-<h3>📈 GitHub Stats</h3>
+### 📈 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=amrithajkumar&show_icons=true&hide_border=true&bg_color=1F2A44&title_color=C8A75E&text_color=E8DCC8&icon_color=C8A75E&rank_icon=github&include_all_commits=true"
-     width="100%"
-     alt="Amritha's GitHub Statistics"/>
+<img width="100%"
+src="https://github-readme-stats.vercel.app/api?username=amrithajkumar&show_icons=true&hide_border=true&bg_color=1F2A44&title_color=C8A75E&text_color=E8DCC8&icon_color=C8A75E&hide=contribs"
+alt="GitHub Statistics"/>
 
 </td>
+<td width="50%" align="center">
 
-<td width="50%" align="center" valign="top">
+### 💻 Most Used Languages
 
-<h3>💻 Most Used Languages</h3>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amrithajkumar&layout=compact&hide_border=true&bg_color=1F2A44&title_color=C8A75E&text_color=E8DCC8&langs_count=6"
-     width="100%"
-     alt="Most Used Languages"/>
+<img width="100%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=amrithajkumar&layout=compact&hide_border=true&bg_color=1F2A44&title_color=C8A75E&text_color=E8DCC8"
+alt="Most Used Languages"/>
 
 </td>
 </tr>
 </table>
+
+</div>
+
 
 <br/>
 
