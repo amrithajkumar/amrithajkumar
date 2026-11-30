@@ -59,19 +59,24 @@
 <td width="55%" valign="top">
 
 
+
 ## <code>✦ About Me</code>
 
-Hey there! I'm **Amritha** 👋
+- 🎓 Computer Science Engineering Undergraduate
+- 💻 Exploring Full-Stack Development, AI & Data
+- 🤖 Interested in Artificial Intelligence and emerging technologies
+- 🎨 Passionate about Creativity, Design & Technology
+- 💡 Enjoy turning ideas into meaningful solutions
+- 🤝 Value Leadership, Collaboration & Teamwork
+- 🚀 Enthusiastic about Innovation, Problem-Solving & Continuous Learning
+- 🌱 Always exploring new possibilities and growing through experiences
 
-A Computer Science Engineering student passionate about exploring technology, building meaningful solutions, and transforming ideas into reality.
+<div align="center">
 
-I'm currently exploring **Full-Stack Development, Artificial Intelligence, and Data**, while continuously expanding my knowledge and discovering new ways to solve real-world problems through technology.
+**Always Curious · Always Creating · Always Evolving ✨**
 
-Beyond coding, I'm fascinated by the intersection of **Creativity, Design & Technology**. I enjoy experimenting with ideas, exploring innovative approaches, and bringing creativity into the way I build and think.
+</div>
 
-I value **collaboration, leadership, and shared learning**. I love taking initiative, working with diverse teams, exchanging ideas, and growing through experiences that challenge me to think differently.
-
-I believe innovation begins with curiosity, meaningful progress comes through collaboration, and creativity makes every idea more interesting.
 
 </td>
 
