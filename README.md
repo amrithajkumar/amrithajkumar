@@ -1,117 +1,93 @@
 
-<!-- ====================================================== -->
-<!-- AMRITHA.DEV | MIDNIGHT UNIVERSE -->
-<!-- Navy #1F2A44 | Beige #E8DCC8 | Gold #C8A75E -->
-<!-- ====================================================== -->
+<!-- =====================================================
+     AMRITHA.DEV | MIDNIGHT OCEAN × AURORA
+     Personal GitHub Portfolio
+====================================================== -->
 
 <div align="center">
 
-<!-- ANIMATED PIXEL BANNER -->
-<img src="https://raw.githubusercontent.com/amrithajkumar/amrithajkumar/main/assets/gitbanner.gif"
-     width="100%"
-     alt="Amritha and her AI companion coding by the ocean"/>
+<!-- ANIMATED HEADER -->
+<img width="100%"
+src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:101B35,35:164B61,70:397C85,100:7565A8&text=AMRITHA.DEV&fontSize=65&fontColor=E9F7FF&fontAlignY=38&desc=Ideas%20%7C%20Code%20%7C%20Creativity&descAlignY=58&descSize=19&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=C8A75E" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=65D6C5&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Amritha+%F0%9F%91%8B;Computer+Science+Undergraduate;Developer+%7C+Creative+Thinker;Building+Ideas+Into+Reality;Always+Learning.+Always+Creating." />
 
 <br/>
 
-<h1>
-  <code>Hey, I'm Amritha! 👋</code>
-</h1>
+<img src="https://img.shields.io/badge/Computer%20Science-Undergraduate-164B61?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Creative%20Thinker-Aurora-7565A8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Always%20Learning-65D6C5?style=for-the-badge&logoColor=white"/>
 
-<h3>
-  <code>amritha@dev:~$ whoami</code>
-</h3>
+<br/><br/>
 
-**Computer Science Undergraduate · Developer · Curious Explorer**
-
-*Building ideas into reality, one commit at a time... ♡*
-
-<br/>
+<a href="https://www.linkedin.com/in/amrithajkumar/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-176B87?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 <a href="https://github.com/amrithajkumar">
-<img src="https://img.shields.io/badge/GitHub-1F2A44?style=for-the-badge&logo=github&logoColor=E8DCC8"/>
-</a>
-<a href="https://www.linkedin.com/in/amrithajkumar/">
-<img src="https://img.shields.io/badge/LinkedIn-1F2A44?style=for-the-badge&logo=linkedin&logoColor=E8DCC8"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-242B45?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<!-- VISITOR COUNT: IMAGE ONLY, NOT A CLICKABLE LINK -->
-<img src="https://komarev.com/ghpvc/?username=amrithajkumar&label=PROFILE+VISITS&color=C8A75E&style=for-the-badge"
-     alt="Profile visits"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C8A75E" width="100%"/>
+<!-- VISITOR COUNTER: IMAGE ONLY, NO EXTERNAL LINK -->
+<img src="https://komarev.com/ghpvc/?username=amrithajkumar&label=PROFILE+VISITS&color=397C85&style=for-the-badge" alt="Profile visit count"/>
 
 </div>
 
-<!-- ====================================================== -->
-<!-- ABOUT ME -->
-<!-- ====================================================== -->
+---
+
+<!-- ABOUT -->
+
+<h2 align="center">✦ WHO AM I?</h2>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1000&color=A99AFF&center=true&vCenter=true&width=600&lines=Curious+Mind.+Creative+Soul.;Technology+with+a+Touch+of+Creativity.;Learning+Today.+Building+Tomorrow."/>
+
+</div>
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="60%" valign="top">
 
-
-
-## <code>✦ About Me</code>
+### 👩🏻‍💻 About Me
 
 - 🎓 Computer Science Engineering Undergraduate
-- 💻 Exploring Full-Stack Development, AI & Data
-- 🤖 Interested in Artificial Intelligence and emerging technologies
+- 💻 Exploring Full-Stack Development
+- 🤖 Interested in AI & Intelligent Systems
+- 📊 Exploring Data & Database Technologies
 - 🎨 Passionate about Creativity, Design & Technology
-- 💡 Enjoy turning ideas into meaningful solutions
-- 🤝 Value Leadership, Collaboration & Teamwork
-- 🚀 Enthusiastic about Innovation, Problem-Solving & Continuous Learning
-- 🌱 Always exploring new possibilities and growing through experiences
-
-<div align="center">
-
-**Always Curious · Always Creating · Always Evolving ✨**
-
-</div>
-
+- 🤝 Love Leadership, Collaboration & Teamwork
+- 🔍 Interested in Research and Innovation
 
 </td>
+<td width="40%" valign="top">
 
-<td width="45%" valign="top">
+### 🌱 Currently Exploring
 
-<h2>✧ Currently Exploring</h2>
-
-- Building full-stack applications
-- Improving coding and problem-solving
-- Exploring AI-powered applications
-- Learning software design concepts
-- Exploring research directions
-- Experimenting with emerging technologies
+- Software Development
+- AI & Emerging Technologies
+- Problem Solving
+- Research Directions
+- UI/UX & Design Concepts
+- Building Real-World Solutions
 
 <br/>
 
-<code>status: learning_and_building</code>
-
-<br/><br/>
-
-<code>current_mode: creative_developer.exe</code>
+`status: continuously_evolving`
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-<!-- ====================================================== -->
-<!-- TECH STACK -->
-<!-- ====================================================== -->
-
+---
 
 <!-- TECH STACK -->
-<h2><code>⚙️ Tech Stack</code></h2>
+
+<h2 align="center">⚡ MY TECH UNIVERSE</h2>
 
 <div align="center">
 
@@ -122,71 +98,88 @@
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 
-<br/><br/>
-
 ### 🌐 Web Development
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 
-<br/><br/>
-
 ### 🗄️ Database Technologies
 
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
-<br/><br/>
-
-### 🛠️ Development & Creative Tools
+### 🛠️ Development Tools
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+
+### 🎨 Design & Creativity
+
 <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
 
 </div>
 
-<hr color="#C8A75E"/>
+---
 
-
-<!-- ====================================================== -->
 <!-- FEATURED PROJECTS -->
-<!-- ====================================================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C8A75E" width="100%"/>
+<h2 align="center">🚀 THINGS I'M BUILDING</h2>
 
-<h2><code>✦ Featured Projects</code></h2>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1000&color=65D6C5&center=true&vCenter=true&width=500&lines=Turning+Ideas+Into+Working+Solutions;Experimenting.+Building.+Improving."/>
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🛰️ Sensor Fusion</h3>
+<h3 align="center">🛰️ Sensor Fusion</h3>
 
-Exploring a multi-sensor fusion system for stealth drone detection using radar, thermal and acoustic sensor information.
+<div align="center">
+<img src="https://img.shields.io/badge/Research-Project-7565A8?style=flat-square"/>
+</div>
 
-**Focus:** Sensor Fusion · Multi-Sensor Systems
+A multi-sensor fusion system exploring stealth drone detection using:
 
+- Radar
+- Thermal
+- Acoustic sensor information
+
+**Focus:** Multi-Sensor Systems · Sensor Fusion
+
+<div align="center">
 <a href="https://github.com/amrithajkumar/sensorfusion">
-<img src="https://img.shields.io/badge/Explore_Project-C8A75E?style=for-the-badge&logo=github&logoColor=1F2A44"/>
+<img src="https://img.shields.io/badge/EXPLORE-164B61?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</div>
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🛍️ Amra Vintage</h3>
+<h3 align="center">🛍️ Amra Vintage</h3>
+
+<div align="center">
+<img src="https://img.shields.io/badge/Web_Development-Project-397C85?style=flat-square"/>
+</div>
 
 An e-commerce web application designed for vintage collectibles.
 
+- Web application development
+- User-focused experience
+- E-commerce functionality
+
 **Focus:** Web Development · E-Commerce
 
+<div align="center">
 <a href="https://github.com/amrithajkumar/Amra-Vintage-E-Commerce-web-">
-<img src="https://img.shields.io/badge/Explore_Project-C8A75E?style=for-the-badge&logo=github&logoColor=1F2A44"/>
+<img src="https://img.shields.io/badge/EXPLORE-164B61?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</div>
 
 </td>
 </tr>
@@ -194,220 +187,150 @@ An e-commerce web application designed for vintage collectibles.
 <tr>
 <td width="50%" valign="top">
 
-<h3>📅 Panic2plan</h3>
+<h3 align="center">📅 Panic2plan</h3>
+
+<div align="center">
+<img src="https://img.shields.io/badge/Productivity-Project-7565A8?style=flat-square"/>
+</div>
 
 A study planner concept focused on organizing academic tasks and improving productivity.
 
-**Focus:** Productivity · Study Planning
+- Academic planning
+- Task organization
+- Productivity-focused design
 
+**Focus:** Productivity · Planning
+
+<div align="center">
 <a href="https://github.com/amrithajkumar/Panic2plan">
-<img src="https://img.shields.io/badge/Explore_Project-C8A75E?style=for-the-badge&logo=github&logoColor=1F2A44"/>
+<img src="https://img.shields.io/badge/EXPLORE-164B61?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</div>
 
 </td>
-
 <td width="50%" valign="top">
 
-<h3>🚀 FinRegTech</h3>
+<h3 align="center">🚀 FinRegTech</h3>
 
-A collaborative FinTech project exploring regulatory intelligence, AI-assisted analysis and compliance workflows.
+<div align="center">
+<img src="https://img.shields.io/badge/Collaborative-Project-397C85?style=flat-square"/>
+</div>
 
-**Role:** QA & Product Analyst · Agile PM · Product Operations
+A collaborative FinTech project exploring regulatory intelligence and AI-assisted compliance workflows.
+
+**My Role:**
+- QA & Product Analyst
+- Agile Project Management
+- Product Operations
 
 **Focus:** FinTech · AI · Regulatory Technology
 
+<div align="center">
 <a href="https://github.com/madhesh2305/FINREG-TECH-SHIPYARD-PROJECT">
-<img src="https://img.shields.io/badge/Collaborative_Project-C8A75E?style=for-the-badge&logo=github&logoColor=1F2A44"/>
+<img src="https://img.shields.io/badge/COLLABORATIVE_PROJECT-164B61?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</div>
 
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
-<!-- ====================================================== -->
-<!-- GITHUB STATISTICS -->
-<!-- ====================================================== -->
+<!-- GITHUB STATS -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C8A75E" width="100%"/>
-
-
-## <code>📊 GitHub Statistics</code>
+<h2 align="center">📊 MY GITHUB ACTIVITY</h2>
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
-### 📈 GitHub Stats
+### 📈 GitHub Statistics
 
-<img width="100%"
-src="https://github-readme-stats.vercel.app/api?username=amrithajkumar&show_icons=true&hide_border=true&bg_color=1F2A44&title_color=C8A75E&text_color=E8DCC8&icon_color=C8A75E&hide=contribs"
-alt="GitHub Statistics"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=amrithajkumar&show_icons=true&hide_border=true&bg_color=101B35&title_color=65D6C5&text_color=E9F7FF&icon_color=A99AFF&rank_icon=github" alt="GitHub statistics"/>
 
 </td>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### 💻 Most Used Languages
 
-<img width="100%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=amrithajkumar&layout=compact&hide_border=true&bg_color=1F2A44&title_color=C8A75E&text_color=E8DCC8"
-alt="Most Used Languages"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amrithajkumar&layout=compact&hide_border=true&bg_color=101B35&title_color=65D6C5&text_color=E9F7FF&langs_count=6" alt="Most used languages"/>
 
 </td>
 </tr>
 </table>
 
-</div>
+<br/>
 
+### 🔥 Contribution Streak
+
+<img width="75%" src="https://streak-stats.demolab.com?user=amrithajkumar&theme=transparent&hide_border=true&ring=65D6C5&fire=FFB78F&currStreakLabel=65D6C5&sideLabels=A9BCD0&dates=A9BCD0&currStreakNum=E9F7FF&sideNums=E9F7FF" alt="GitHub streak"/>
 
 <br/>
 
-<h3>🔥 Contribution Streak</h3>
+### 🐍 Contribution Journey
 
-<img src="https://streak-stats.demolab.com?user=amrithajkumar&theme=transparent&hide_border=true&ring=C8A75E&fire=C8A75E&currStreakLabel=C8A75E&sideLabels=E8DCC8&dates=E8DCC8&currStreakNum=E8DCC8&sideNums=E8DCC8"
-     width="90%"
-     alt="GitHub Contribution Streak"/>
+<img width="100%" src="https://raw.githubusercontent.com/amrithajkumar/amrithajkumar/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake"/>
 
 </div>
 
-<br/>
+---
 
-<!-- ====================================================== -->
-<!-- BEYOND THE CODE -->
-<!-- ====================================================== -->
+<!-- BEYOND CODE -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C8A75E" width="100%"/>
+<h2 align="center">🎨 BEYOND THE CODE</h2>
 
 <div align="center">
-
-<h2><code>🎮 Beyond the Code</code></h2>
-
-*Because there's more to me than just lines of code.*
-
-<br/>
 
 <table>
 <tr>
-<td align="center" width="25%">
-
-<h2>🎨</h2>
-
-**Art & Design**
-
-</td>
-<td align="center" width="25%">
-
-<h2>🎮</h2>
-
-**Gaming**
-
-</td>
-<td align="center" width="25%">
-
-<h2>📸</h2>
-
-**Photography**
-
-</td>
-<td align="center" width="25%">
-
-<h2>🎵</h2>
-
-**Music**
-
-</td>
+<td align="center">🎨<br/>Art & Design</td>
+<td align="center">📸<br/>Photography</td>
+<td align="center">💃<br/>Dance</td>
+<td align="center">🎵<br/>Music</td>
 </tr>
-
 <tr>
-<td align="center">
-
-<h2>💃</h2>
-
-**Dance**
-
-</td>
-<td align="center">
-
-<h2>✈️</h2>
-
-**Travel**
-
-</td>
-<td align="center">
-
-<h2>🌊</h2>
-
-**Sea & Nature**
-
-</td>
-<td align="center">
-
-<h2>✨</h2>
-
-**Exploring**
-
-</td>
+<td align="center">🏏<br/>Cricket</td>
+<td align="center">🏸<br/>Badminton</td>
+<td align="center">✈️<br/>Travel</td>
+<td align="center">🌊<br/>Exploring</td>
 </tr>
 </table>
 
-<br/>
-
-<code>creative_mind.exe | always_running</code>
-
 </div>
 
-<br/>
+---
 
-<!-- ====================================================== -->
-<!-- LET'S CONNECT -->
-<!-- ====================================================== -->
+<!-- CONNECT -->
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C8A75E" width="100%"/>
+<h2 align="center">🌌 LET'S CREATE SOMETHING TOGETHER</h2>
 
 <div align="center">
 
-<h2><code>🤝 Let's Connect!</code></h2>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=A99AFF&center=true&vCenter=true&width=600&lines=Good+Ideas+Grow+Through+Collaboration.;Always+Open+To+Learning+And+Connecting.;Let's+Build+Something+Meaningful."/>
 
-*Have an idea, project or something interesting to build? Let's talk!*
-
-<br/>
+<br/><br/>
 
 <a href="https://github.com/amrithajkumar">
-<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-1F2A44?style=for-the-badge&logo=github&logoColor=E8DCC8"
-     height="45"/>
+<img height="48" src="https://img.shields.io/badge/GITHUB-Explore_My_Work-242B45?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-&nbsp;&nbsp;
 
 <a href="https://www.linkedin.com/in/amrithajkumar/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-1F2A44?style=for-the-badge&logo=linkedin&logoColor=E8DCC8"
-     height="45"/>
+<img height="48" src="https://img.shields.io/badge/LINKEDIN-Let's_Connect-176B87?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<a href="mailto:717824p106@kce.ac.in">
-<img src="https://img.shields.io/badge/Email-Say_Hello-C8A75E?style=for-the-badge&logo=gmail&logoColor=1F2A44"
-     height="40"/>
-</a>
+<code>LEARN • BUILD • EXPLORE • COLLABORATE • EVOLVE</code>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=C8A75E" width="75%"/>
+**✦ A little universe of code, creativity and endless possibilities. ✦**
 
-<br/>
+</div>
 
-<code>Learning · Building · Exploring · Travelling · Growing</code>
-
-<br/><br/>
-
-### ✦ A little universe of code & creativity. ✦
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,50:C8A75E,100:1F2A44&height=130&section=footer&animation=twinkling" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7565A8,50:397C85,100:101B35&height=130&section=footer"/>
 
 </div>
