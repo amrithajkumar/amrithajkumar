@@ -57,7 +57,7 @@ I'm a Computer Science undergraduate interested in building meaningful software,
 <tr>
 <td width="33%" valign="top">
 
-### 🛍️ Hasbee Vintage
+### 🛍️ Amra Vintage
 
 An e-commerce website exploring web development and online shopping experiences.
 
